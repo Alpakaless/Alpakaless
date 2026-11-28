@@ -11,7 +11,7 @@
 <text x="112" y="20.5" text-anchor="middle" class="s" style="fill:#9399b2;font-weight:700">4</text>
 <rect x="130" y="7" width="24" height="18" rx="5" fill="#1e1e2e"/>
 <text x="142" y="20.5" text-anchor="middle" class="s" style="fill:#9399b2;font-weight:700">5</text>
-<text x="430.0" y="20.5" text-anchor="middle" class="s m">kitty — ~/gustavo</text>
+<text x="430.0" y="20.5" text-anchor="middle" class="s m">kitty — ~/alpaka</text>
 <text x="846" y="20.5" text-anchor="end" class="s"><tspan class="g">● open to work</tspan><tspan dx="16" class="b">SBC · SP</tspan></text>
 <rect x="2" y="42" width="856" height="806" rx="12" fill="#181825" stroke="#cba6f7" stroke-width="2"/>
 <path d="M3 72 H857" stroke="#313244"/>
@@ -19,7 +19,7 @@
 <circle cx="800" cy="57" r="5" fill="#f38ba8" opacity=".85"/>
 <circle cx="818" cy="57" r="5" fill="#f9e2af" opacity=".85"/>
 <circle cx="836" cy="57" r="5" fill="#a6e3a1" opacity=".85"/>
-<text x="24" y="111.69999999999999"><tspan class="g">gustavo@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> fastfetch</text>
+<text x="24" y="111.69999999999999"><tspan class="g">alpaka@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> fastfetch</text>
 <text x="20" y="129.7" class="b" style="font-size:10.5px;font-weight:700" xml:space="preserve">                  -`</text>
 <text x="20" y="142.1" class="b" style="font-size:10.5px;font-weight:700" xml:space="preserve">                 .o+`</text>
 <text x="20" y="154.5" class="b" style="font-size:10.5px;font-weight:700" xml:space="preserve">                `ooo/</text>
@@ -38,7 +38,7 @@
 <text x="20" y="315.7" class="b" style="font-size:10.5px;font-weight:700" xml:space="preserve">  `/ossssso+/:-        -:/+osssso+-</text>
 <text x="20" y="328.1" class="b" style="font-size:10.5px;font-weight:700" xml:space="preserve"> `+sso+:-`                 `.-/+oso:</text>
 <text x="20" y="340.5" class="b" style="font-size:10.5px;font-weight:700" xml:space="preserve">`++:.                           `-/+/</text>
-<text x="330" y="145.7"><tspan class="k" style="font-size:22px">gustavo</tspan><tspan class="m" style="font-size:22px">@</tspan><tspan class="k" style="font-size:22px">arch</tspan></text>
+<text x="330" y="145.7"><tspan class="k" style="font-size:22px">alpaka</tspan><tspan class="m" style="font-size:22px">@</tspan><tspan class="k" style="font-size:22px">arch</tspan></text>
 <text x="330" y="163.7" class="m">───────────────────────────────</text>
 <text x="330" y="187.7" xml:space="preserve"><tspan class="k">nome</tspan><tspan x="410" class="m">›</tspan><tspan x="430">Gustavo de Almeida</tspan></text>
 <text x="330" y="208.7" xml:space="preserve"><tspan class="k">local</tspan><tspan x="410" class="m">›</tspan><tspan x="430">São Bernardo do Campo, SP</tspan></text>
@@ -55,23 +55,23 @@
 <rect x="460" y="328.7" width="22" height="12" rx="3" fill="#89b4fa"/>
 <rect x="486" y="328.7" width="22" height="12" rx="3" fill="#cba6f7"/>
 <rect x="512" y="328.7" width="22" height="12" rx="3" fill="#f5c2e7"/>
-<text x="24" y="388.59999999999997"><tspan class="g">gustavo@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> whoami</text>
+<text x="24" y="388.59999999999997"><tspan class="g">alpaka@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> whoami</text>
 <text x="24" y="413.59999999999997" xml:space="preserve"><tspan class="hl">Construo software e cuido da infraestrutura que o mantém de pé.</tspan></text>
 <text x="24" y="434.59999999999997" xml:space="preserve"><tspan class="">Estudo ADS na Fatec São Caetano do Sul e passo boa parte do tempo no terminal,</tspan></text>
 <text x="24" y="455.59999999999997" xml:space="preserve"><tspan class="">mexendo em Linux, redes e no meu próprio setup. Procuro minha primeira vaga</tspan></text>
 <text x="24" y="476.59999999999997" xml:space="preserve"><tspan class="">em infraestrutura, DevOps, sysadmin ou desenvolvimento.</tspan></text>
-<text x="24" y="512.3"><tspan class="g">gustavo@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> ls ~/projetos</text>
+<text x="24" y="512.3"><tspan class="g">alpaka@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> ls ~/projetos</text>
 <text x="24" y="537.3" xml:space="preserve"><tspan class="m">drwxr-xr-x</tspan>  <tspan class="k">risotto/</tspan>  app em Rust que aplica dotfiles com um clique, e desfaz também</text>
 <text x="24" y="558.3" xml:space="preserve"><tspan class="m">drwxr-xr-x  ???/      em breve</tspan></text>
-<text x="24" y="594.0"><tspan class="g">gustavo@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> cat stack.conf</text>
+<text x="24" y="594.0"><tspan class="g">alpaka@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> cat stack.conf</text>
 <text x="24" y="619.0" xml:space="preserve"><tspan class="y">[infra]</tspan><tspan x="120">linux (arch, ubuntu) · bash · ssh · docker · compose · git · redes</tspan></text>
 <text x="24" y="640.0" xml:space="preserve"><tspan class="y">[dados]</tspan><tspan x="120">sql · mysql · postgresql</tspan></text>
 <text x="24" y="661.0" xml:space="preserve"><tspan class="y">[código]</tspan><tspan x="120">rust · python · php · javascript</tspan></text>
 <text x="24" y="682.0" xml:space="preserve"><tspan class="y">[web]</tspan><tspan x="120">vue · react · laravel · tailwind</tspan></text>
-<text x="24" y="717.7"><tspan class="g">gustavo@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> contato</text>
+<text x="24" y="717.7"><tspan class="g">alpaka@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> contato</text>
 <text x="24" y="742.7" xml:space="preserve"><tspan class="k">site</tspan><tspan x="120" class="m">→</tspan><tspan x="144" class="b">alpakaless.github.io</tspan></text>
 <text x="24" y="763.7" xml:space="preserve"><tspan class="k">linkedin</tspan><tspan x="120" class="m">→</tspan><tspan x="144" class="b">in/gustavoalsilva</tspan></text>
 <text x="24" y="784.7" xml:space="preserve"><tspan class="k">e-mail</tspan><tspan x="120" class="m">→</tspan><tspan x="144" class="b">gusta.al.silva@gmail.com</tspan></text>
-<text x="24" y="820.4000000000001"><tspan class="g">gustavo@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> </text>
-<rect class="cur" x="160" y="807.4000000000001" width="9" height="17" fill="#cdd6f4"/>
+<text x="24" y="820.4000000000001"><tspan class="g">alpaka@arch</tspan><tspan class="m">:</tspan><tspan class="b">~</tspan><tspan class="m">$</tspan> </text>
+<rect class="cur" x="152" y="807.4000000000001" width="9" height="17" fill="#cdd6f4"/>
 </svg>
